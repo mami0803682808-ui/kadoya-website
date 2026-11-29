@@ -279,9 +279,8 @@ html.kadoya-home .scroll-ready .arrival-signature{background:#000!important}
 html.kadoya-home .scroll-ready .arrival-signature{transform:none;transition:none}
 html.kadoya-home .scroll-ready .arrival-mark svg{animation:none}
 
-/* Seasonal opening notice: match the existing dark and gold branding. */
-.holiday-notice{background:#151411;color:#f4eddf;text-align:center;border-block:1px solid #8a744d}
-.holiday-notice .holiday-period{color:#d7c08c;letter-spacing:.15em;font-size:14px}
-.holiday-notice h2{font-size:clamp(22px,5vw,32px);line-height:1.5;margin:12px 0 24px}
-.holiday-notice p{font-size:16px;line-height:1.9;margin:16px 0;overflow-wrap:anywhere}
-.holiday-notice a{display:inline-flex;align-items:center;min-height:44px;color:#e1cd9a;text-underline-offset:.3em;font-size:16px}
+/* Keep the holiday schedule beside the regular opening hours. */
+.holiday-hours{margin-top:24px;padding-top:20px;border-top:1px solid currentColor;scroll-margin-top:100px}
+.holiday-hours h3{font-size:16px;line-height:1.7;margin:0 0 16px}
+.holiday-hours p{margin:0 0 16px;line-height:1.9}
+.holiday-hours p:last-child{margin-bottom:0}
