@@ -3,7 +3,7 @@
     "keyword": "角屋 小牧",
     "targetPath": "/",
     "status": "observing",
-    "nextReviewDate": "2026-12-22",
+    "nextReviewDate": "2026-12-27",
     "actions": [
       {
         "date": "2026-10-01",
@@ -544,6 +544,33 @@
           }
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": 2.348973607038123,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 2.348973607038123,
+          "impressions": 341,
+          "clicks": 39,
+          "ctr": 0.11436950146627566,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.0784883720930232,
+            "impressions": 344,
+            "clicks": 85,
+            "ctr": 0.24709302325581395,
+            "status": "measured"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
@@ -1089,10 +1116,38 @@
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "index.html",
+          "kishimen/index.html",
+          "style.css"
+        ],
+        "rankAtAction": 8.117647058823529,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 8.117647058823529,
+          "impressions": 17,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.125,
+            "impressions": 32,
+            "clicks": 1,
+            "ctr": 0.03125,
+            "status": "measured"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2026-12-22"
+    "nextReviewDate": "2026-12-27"
   },
   {
     "keyword": "小牧 定食",
@@ -1661,10 +1716,38 @@
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "index.html",
+          "style.css",
+          "teishoku/index.html"
+        ],
+        "rankAtAction": 11,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 11,
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.892857142857142,
+            "impressions": 28,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2026-12-22"
+    "nextReviewDate": "2026-12-27"
   },
   {
     "keyword": "小牧 モーニング",
@@ -2207,10 +2290,38 @@
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "index.html",
+          "morning/index.html",
+          "style.css"
+        ],
+        "rankAtAction": 10.222222222222221,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.222222222222221,
+          "impressions": 45,
+          "clicks": 3,
+          "ctr": 0.06666666666666667,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 14.063829787234043,
+            "impressions": 47,
+            "clicks": 3,
+            "ctr": 0.06382978723404255,
+            "status": "measured"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2026-12-22"
+    "nextReviewDate": "2026-12-27"
   },
   {
     "keyword": "小牧 味噌煮込み",
@@ -2753,10 +2864,38 @@
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "index.html",
+          "misonikomi/index.html",
+          "style.css"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2026-12-22"
+    "nextReviewDate": "2026-12-27"
   },
   {
     "keyword": "小牧 味噌煮込みきしめん",
@@ -3299,10 +3438,38 @@
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "index.html",
+          "misonikomi/index.html",
+          "style.css"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2026-12-22"
+    "nextReviewDate": "2026-12-27"
   },
   {
     "keyword": "小牧 味噌カツ",
@@ -3845,10 +4012,38 @@
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "index.html",
+          "misokatsu/index.html",
+          "style.css"
+        ],
+        "rankAtAction": 3.263157894736842,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.263157894736842,
+          "impressions": 19,
+          "clicks": 2,
+          "ctr": 0.10526315789473684,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.347826086956522,
+            "impressions": 23,
+            "clicks": 2,
+            "ctr": 0.08695652173913043,
+            "status": "measured"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2026-12-22"
+    "nextReviewDate": "2026-12-27"
   },
   {
     "keyword": "小牧 田楽",
@@ -4391,9 +4586,37 @@
         },
         "done": "年越し蕎麦は店内飲食のみ提供・持ち帰り休止へ変更",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-11-29T15:53:35+09:00",
+        "commit": "e6e416e6f7cabea19d612682402a5cfa5b552eba",
+        "files": [
+          "dengaku/index.html",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add confirmed 2026–2027 holiday opening hours",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2026-12-22"
+    "nextReviewDate": "2026-12-27"
   }
 ]
