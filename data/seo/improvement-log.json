@@ -626,6 +626,32 @@
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": 1.8862275449101797,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 1.8862275449101797,
+          "impressions": 334,
+          "clicks": 43,
+          "ctr": 0.12874251497005987,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.1216617210682494,
+            "impressions": 337,
+            "clicks": 86,
+            "ctr": 0.2551928783382789,
+            "status": "measured"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
   },
@@ -1252,6 +1278,32 @@
           }
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": 7.466666666666667,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 7.466666666666667,
+          "impressions": 30,
+          "clicks": 2,
+          "ctr": 0.06666666666666667,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.25,
+            "impressions": 40,
+            "clicks": 3,
+            "ctr": 0.075,
+            "status": "measured"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -1908,6 +1960,32 @@
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": 10.8,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 10.8,
+          "impressions": 5,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.80952380952381,
+            "impressions": 21,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -2536,6 +2614,32 @@
           }
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": 10.216216216216216,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.216216216216216,
+          "impressions": 111,
+          "clicks": 1,
+          "ctr": 0.009009009009009009,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 12.412280701754385,
+            "impressions": 114,
+            "clicks": 1,
+            "ctr": 0.008771929824561403,
+            "status": "measured"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -3166,6 +3270,32 @@
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -3794,6 +3924,32 @@
           }
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -4424,6 +4580,32 @@
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": 3.15,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.15,
+          "impressions": 20,
+          "clicks": 3,
+          "ctr": 0.15,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.24,
+            "impressions": 25,
+            "clicks": 3,
+            "ctr": 0.12,
+            "status": "measured"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -5052,6 +5234,32 @@
           }
         },
         "done": "fix(a11y): add keyboard shortcut to homepage menu",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-11T23:32:01+09:00",
+        "commit": "9fb4fbad420d3ddcd64466574538dcbf8caa7b5e",
+        "files": [
+          "script.js"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "fix(a11y): focus menu after activating keyboard skip link",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
