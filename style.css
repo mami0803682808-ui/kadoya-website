@@ -284,3 +284,7 @@ html.kadoya-home .scroll-ready .arrival-mark svg{animation:none}
 .holiday-hours h3{font-size:16px;line-height:1.7;margin:0 0 16px}
 .holiday-hours p{margin:0 0 16px;line-height:1.9}
 .holiday-hours p:last-child{margin-bottom:0}
+
+/* Keyboard users can reach the menu without traversing the opening and header. */
+.skip-to-menu{position:fixed;top:12px;left:12px;z-index:10000;padding:12px 18px;background:#111;color:#fff;border:2px solid #d9bd76;border-radius:4px;font-size:1rem;transform:translateY(calc(-100% - 24px))}
+.skip-to-menu:focus{transform:none;outline:3px solid #fff;outline-offset:3px}
