@@ -1557,5 +1557,37 @@
     "tbtMs": 0,
     "transferBytes": 722679,
     "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
+  },
+  {
+    "mode": "mobile",
+    "measuredAt": "2026-12-11T14:30:21.574Z",
+    "url": "http://localhost:8080/",
+    "sourceCommit": "9daf2308c8af2e03e253e42832fd5d6789ec9ac7",
+    "status": "measured",
+    "measurementErrors": [],
+    "performance": 0.83,
+    "accessibility": 0.97,
+    "seo": 1,
+    "lcpMs": 3752.0407999999998,
+    "cls": 0,
+    "tbtMs": 248,
+    "transferBytes": 723125,
+    "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
+  },
+  {
+    "mode": "desktop",
+    "measuredAt": "2026-12-11T14:30:34.020Z",
+    "url": "http://localhost:8080/",
+    "sourceCommit": "9daf2308c8af2e03e253e42832fd5d6789ec9ac7",
+    "status": "measured",
+    "measurementErrors": [],
+    "performance": 1,
+    "accessibility": 0.97,
+    "seo": 1,
+    "lcpMs": 822.0916,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 723125,
+    "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
   }
 ]
