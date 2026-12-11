@@ -20,7 +20,6 @@
         event.preventDefault();
         if (location.hash !== '#menu') history.pushState(null, '', '#menu');
         scrollToMenu();
-        if (link.classList.contains('skip-to-menu')) menu.focus({ preventScroll: true });
       });
     });
     if (location.hash === '#menu' && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') {
