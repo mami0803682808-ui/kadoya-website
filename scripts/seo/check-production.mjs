@@ -33,12 +33,22 @@ try {
       const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,brokenImages:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src),phone:[...document.querySelectorAll('a[href^="tel:"]')].map(a=>a.getAttribute('href'))}));
       if(state.overflow||state.brokenImages.length||!state.phone.includes('tel:0568722127'))throw new Error(`Layout failed: ${width} ${route} ${JSON.stringify(state)}`);
       if(route==='/') {
-        await page.click('.opening-shortcuts a[href="#menu"]');
+        const shortcut = '.opening-shortcuts a[href="#menu"]';
+        await page.waitForSelector(shortcut,{hidden:true,timeout:5000});
+        await page.evaluate(()=>{
+          const opening=document.querySelector('.opening-new');
+          const stage=opening.querySelector('.opening-stage');
+          window.scrollTo({top:opening.offsetTop+(opening.offsetHeight-stage.offsetHeight)*.50,behavior:'instant'});
+        });
+        await page.waitForSelector(shortcut,{visible:true,timeout:5000});
+        await page.click(shortcut);
         await page.waitForFunction(()=>Math.abs(document.querySelector('#menu').getBoundingClientRect().top)<250);
         for(const key of ['set','noodle','side','morning','season']) {
           await page.click(`[data-menu-tab="${key}"]`);
           await page.waitForFunction(key=>document.querySelector(`[data-menu-tab="${key}"]`).getAttribute('aria-selected')==='true'&&!document.querySelector(`[data-menu-panel="${key}"]`).hidden,{},key);
         }
+        await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+        await page.waitForSelector(shortcut,{hidden:true,timeout:5000});
       }
       result.layouts.push({route,width,...state});
     }

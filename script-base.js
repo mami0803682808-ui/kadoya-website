@@ -33,6 +33,7 @@ function updateOpening() {
   opening.style.setProperty('--signature-wipe', (135 - fade * 170) + '%');
   opening.style.setProperty('--signature-y', reduceMotion.matches ? '0px' : (-progress * 14) + 'px');
   const copyOpacity = smooth((progress - .80) / .16);
+  opening.classList.toggle('opening-shortcuts-ready', progress >= .20 && copyOpacity < .995);
   opening.style.setProperty('--copy-opacity', copyOpacity);
   document.documentElement.classList.toggle('opening-copy-visible', copyOpacity >= .995);
   opening.style.setProperty('--cue-opacity', 1 - smooth(progress / .2));
