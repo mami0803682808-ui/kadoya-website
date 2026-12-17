@@ -34,6 +34,7 @@ try {
       const response=await page.goto(new URL(route,base).href,{waitUntil:'networkidle0'});
       if(!response.ok())throw new Error(`HTTP ${response.status()} ${route}`);
       const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,brokenImages:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src),phone:[...document.querySelectorAll('a[href^="tel:"]')].map(a=>a.getAttribute('href'))}));
+      if(newsRoutes.includes(route)&&!(await page.$eval('.news-page-header img',img=>img.getBoundingClientRect().width<=141)))throw new Error('News page styling failed: '+route);
       if(state.overflow||state.brokenImages.length||!state.phone.includes('tel:0568722127'))throw new Error(`Layout failed: ${width} ${route} ${JSON.stringify(state)}`);
       if(route==='/') {
         // Warm curtains stay on the homepage; details and archive use independent pages.

@@ -12,6 +12,9 @@ BASE = "https://komaki-kadoya.com"
 HOME_LIMIT = 4
 LOGO = "/images/optimized/kadoya-logo-lossless.webp"
 CSS_VERSION = "20261217-archive"
+# Embed the small shared stylesheet into generated pages so new-page styling
+# is independent of stale CDN asset cache responses during deployment.
+PAGE_STYLE = (ROOT / "news-pages.css").read_text()
 POSTS = json.loads((ROOT / "data/news.json").read_text())
 POSTS.sort(key=lambda p: p["date"], reverse=True)  # Same-day notices keep their editorial order.
 SLUGS = {p["slug"] for p in POSTS}
@@ -99,7 +102,7 @@ def page(title, path, description, content, post=None):
 <title>{e(full_title)}</title><meta name="description" content="{e(description)}">
 <link rel="canonical" href="{e(canonical)}"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="{'article' if post else 'website'}"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="{e(full_title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{e(canonical)}"><meta property="og:image" content="{e(pic)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/news-pages.css?v={CSS_VERSION}"><script defer src="/news.js?v={CSS_VERSION}"></script></head>
+<link rel="icon" href="/favicon.png"><style>{PAGE_STYLE}</style><script defer src="/news.js?v={CSS_VERSION}"></script></head>
 <body class="news-page"><header class="news-page-header"><a href="/" aria-label="角屋 トップへ"><img src="{LOGO}" alt="角屋" width="2086" height="754"></a><a class="news-page-phone" href="tel:0568722127">電話する</a></header>
 <main class="news-page-main"><nav class="news-breadcrumb" aria-label="パンくず">{crumb}</nav>
 {content}
