@@ -65,7 +65,10 @@ for slug,title,headline,intro,names,note in pages:
 <section class="visit"><p class="eyebrow">VISIT KADOYA</p><h2>田県神社前駅から徒歩1分</h2>{shop}<p><a class="button" href="/#access">アクセス・地図を見る</a></p><p><a href="https://www.instagram.com/komaki_kadoya/" target="_blank" rel="noopener">最新の営業案内は公式Instagramへ</a></p></section>
 <section class="related"><h2>ほかのお品書き</h2><nav aria-label="料理別ページ">{links}</nav></section></main><footer><a href="/">角屋 公式サイト</a><p>1973年3月3日創業 · 愛知県小牧市久保一色1038-1</p></footer></body></html>'''
     target=ROOT/slug;target.mkdir(exist_ok=True);(target/'index.html').write_text(output)
-(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>https://komaki-kadoya.com{p}</loc></url>\n' for p in ['/']+[f'/{p[0]}/' for p in pages])+'</urlset>\n')
+# Keep independently generated news pages in the sitemap when intent pages are rebuilt.
+news_root=ROOT/'news'
+news_paths=(['/news/']+sorted('/'+str(p.parent.relative_to(ROOT))+'/' for p in news_root.rglob('index.html') if p.parent!=news_root)) if (news_root/'index.html').exists() else []
+(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>https://komaki-kadoya.com{p}</loc></url>\n' for p in ['/']+[f'/{p[0]}/' for p in pages]+news_paths)+'</urlset>\n')
 nav='<nav class="menu-intent-links" aria-label="料理別のご案内">'+links+'</nav>'
 if 'class="menu-intent-links"' in s:s=re.sub(r'<nav class="menu-intent-links".*?</nav>',nav,s,flags=re.S)
 else:s=s.replace('<div class="menu-tabs"',nav+'\n<div class="menu-tabs"',1)

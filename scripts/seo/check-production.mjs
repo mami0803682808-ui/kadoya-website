@@ -5,7 +5,10 @@ import {execFileSync} from 'node:child_process';
 import puppeteer from 'puppeteer-core';
 const base=process.env.SITE_URL||'https://komaki-kadoya.com';
 const output=process.env.CHECK_OUTPUT||'/tmp/kadoya-production-check.json';
-const paths=['index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/shiratama-ice-news.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
+const newsPosts=JSON.parse(fs.readFileSync('data/news.json','utf8'));
+const newsPages=['news/index.html',...newsPosts.map(p=>'news/'+p.slug+'/index.html')];
+const newsRoutes=newsPages.map(file=>'/'+file.replace(/index\.html$/,''));
+const paths=['news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/shiratama-ice-news.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const result={checkedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),base,files:[],layouts:[],status:'failed'};
 let browser;
@@ -27,28 +30,36 @@ try {
   browser=await puppeteer.launch({executablePath,headless:true,args:['--no-sandbox']});
   for(const width of [375,1280]) {
     const page=await browser.newPage();await page.setViewport({width,height:900,deviceScaleFactor:1});
-    for(const route of ['/','/teishoku/','/kishimen/','/morning/','/misonikomi/','/misokatsu/','/dengaku/']) {
+    for(const route of ['/','/teishoku/','/kishimen/','/morning/','/misonikomi/','/misokatsu/','/dengaku/',...newsRoutes]) {
       const response=await page.goto(new URL(route,base).href,{waitUntil:'networkidle0'});
       if(!response.ok())throw new Error(`HTTP ${response.status()} ${route}`);
       const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,brokenImages:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src),phone:[...document.querySelectorAll('a[href^="tel:"]')].map(a=>a.getAttribute('href'))}));
       if(state.overflow||state.brokenImages.length||!state.phone.includes('tel:0568722127'))throw new Error(`Layout failed: ${width} ${route} ${JSON.stringify(state)}`);
       if(route==='/') {
-        // News curtains: narrow view must scroll; arrow and detail navigation remain operable.
+        // Warm curtains stay on the homepage; details and archive use independent pages.
         const news = await page.evaluate(() => {
           const t=document.querySelector('#news-track');
-          return {count:t.querySelectorAll('.news-panel:not([hidden])').length,scrollable:t.scrollWidth>t.clientWidth+2,overflow:document.querySelector('#news').getBoundingClientRect().width>innerWidth+1};
+          return {count:t.querySelectorAll('.news-panel:not([hidden])').length,scrollable:t.scrollWidth>t.clientWidth+2,overflow:document.querySelector('#news').getBoundingClientRect().width>innerWidth+1,inlineDetails:!!document.querySelector('#news-list')};
         });
-        if(news.overflow||news.count<2)throw new Error('News layout failed: '+JSON.stringify(news));
-        if(width===375){
+        if(news.overflow||news.count>4||news.inlineDetails)throw new Error('News layout failed: '+JSON.stringify(news));
+        if(width===375&&news.count>1){
           if(!news.scrollable)throw new Error('News carousel is not scrollable on mobile');
           await page.click('.news-next');
           await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft>60);
           await page.click('.news-prev');
           await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft<2);
         }
-        await page.click('.news-panel:not([hidden]) .news-fabric');
-        await page.waitForFunction(()=>document.querySelector('#news-list').open);
-        await page.evaluate(()=>{document.querySelector('#news-list').open=false;window.scrollTo({top:0,behavior:'instant'});});
+        if(news.count){
+          const articleHref=await page.$eval('.news-panel:not([hidden]) .news-fabric',a=>a.href);
+          await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click('.news-panel:not([hidden]) .news-fabric')]);
+          if(page.url()!==articleHref||!(await page.$('.news-page-article h1')))throw new Error('News card did not open its article');
+          await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click('.news-page-actions a[href="/news/"]')]);
+          if(!(await page.$('.archive-list')))throw new Error('News article return link failed');
+          await page.goto(new URL('/',base).href,{waitUntil:'networkidle0'});
+        }
+        await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.click('.news-list-link')]);
+        if(page.url()!==new URL('/news/',base).href||!(await page.$('.archive-list')))throw new Error('News archive link failed');
+        await page.goto(new URL('/',base).href,{waitUntil:'networkidle0'});
         const shortcut = '.opening-shortcuts a[href="#menu"]';
         await page.waitForSelector(shortcut,{hidden:true,timeout:5000});
         await page.evaluate(()=>{
@@ -70,6 +81,16 @@ try {
     }
     await page.close();
   }
+  const expiryPage=await browser.newPage();
+  await expiryPage.evaluateOnNewDocument(()=>{Date.now=()=>new Date('2027-01-04T00:00:00+09:00').getTime();});
+  await expiryPage.goto(new URL('/',base).href,{waitUntil:'networkidle0'});
+  const expiredVisible=await expiryPage.evaluate(()=>[...document.querySelectorAll('[data-news-expires]')].some(el=>Date.parse(el.dataset.newsExpires)<=Date.now()&&!el.hidden));
+  if(expiredVisible)throw new Error('Expired news is still visible on homepage');
+  await expiryPage.goto(new URL('/news/',base).href,{waitUntil:'networkidle0'});
+  if(!(await expiryPage.$('a[href="/news/2027-new-year-reservations/"]')))throw new Error('Historical article removed from archive');
+  await expiryPage.goto(new URL('/news/2027-new-year-reservations/',base).href,{waitUntil:'networkidle0'});
+  if(!(await expiryPage.$('.archived-notice:not([hidden])')))throw new Error('Expired article lacks archive notice');
+  await expiryPage.close();
   result.status='passed';
 } catch(error) {result.error=error.message;process.exitCode=1;}
 finally {

@@ -2,7 +2,7 @@ name: Verify published site
 on:
   push:
     branches: [main]
-    paths: ['*.html', '*.css', '*.js', 'images/**', '*/index.html', 'scripts/seo/check-production.mjs', '.github/workflows/production-check.yml']
+    paths: ['*.html', '*.css', '*.js', 'images/**', '*/index.html', 'news/**', 'data/news.json', 'scripts/build-news.py', 'scripts/seo/check-production.mjs', '.github/workflows/production-check.yml']
   workflow_run:
     workflows: ['SEO Site Review']
     types: [completed]
@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check generated news files
+        run: python scripts/build-news.py --check
       - run: npm install --no-save --package-lock=false puppeteer-core@24.15.0 lighthouse@12.8.2
       - name: Check published files and mobile/desktop interactions
         env:

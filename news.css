@@ -51,21 +51,23 @@
   overflow:hidden;box-shadow:0 8px 14px #3e2c151b;
   transform-origin:top center; transform:rotate(var(--news-sway,0deg)); transition:transform .22s ease-out;
 }
-.news-fabric:focus-visible,.news-controls button:focus-visible,.news-list summary:focus-visible,.news-track:focus-visible{outline:2px solid #835923;outline-offset:4px}
+.news-fabric:focus-visible,.news-controls button:focus-visible,.news-list-link:focus-visible,.news-track:focus-visible{outline:2px solid #835923;outline-offset:4px}
 .news-visual{
   position:relative;display:flex; flex-direction:column; align-items:center; justify-content:center;
   aspect-ratio:1.1; padding:16px 12px; text-align:center;
   font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;
   line-height:1.55;
 }
-.news-visual-reservation,.news-visual-price{
+.news-visual-reservation,.news-visual-price,.news-visual-holiday,.news-visual-notice{
   color:#f8f1dc;
   background:repeating-linear-gradient(90deg,#f6f1e709 0 1px,transparent 1px 4px),repeating-linear-gradient(0deg,#f6f1e708 0 1px,transparent 1px 4px),#22211e;
 }
-.news-visual-reservation::after,.news-visual-price::after{
+.news-visual-reservation::after,.news-visual-price::after,.news-visual-holiday::after,.news-visual-notice::after{
   content:"";position:absolute;inset:9px;border:1px solid #c5a46d55;pointer-events:none;
 }
 .news-visual-price{background-color:#3b3026}
+.news-visual-holiday{background-color:#272b27}
+.news-visual-holiday .news-kicker{font-size:clamp(11px,1.25vw,14px)}
 .news-kicker{font-size:clamp(13px,1.5vw,16px);font-weight:600;letter-spacing:.06em;color:#e4c58f;display:block;margin-bottom:10px}
 .news-visual-title{font-weight:600;font-size:clamp(21px,2.4vw,28px);line-height:1.6;display:block;letter-spacing:.045em}
 .news-visual-sub{font-size:12px;line-height:1.5;margin-top:12px;color:#e4c58f;display:block}
@@ -73,8 +75,8 @@
 .news-visual-photo img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;display:block}
 .news-photo-label{position:absolute;top:10px;left:10px;display:block;background:#272019e6;color:#fff6dc;padding:3px 8px;font-weight:600;font-size:13px}
 .news-label{display:flex;flex:1;flex-direction:column;justify-content:center;gap:3px;padding:15px 16px 17px;line-height:1.5}
-.news-label time,.news-list-content time{font-size:12px;color:#54493c;letter-spacing:.075em;font-variant-numeric:tabular-nums}
-.news-label>span{display:flex;justify-content:space-between;align-items:center;gap:4px;font-family:"Noto Serif JP","Yu Mincho",serif;font-size:clamp(15px,1.75vw,20px);font-weight:600}
+.news-label time{font-size:12px;color:#54493c;letter-spacing:.075em;font-variant-numeric:tabular-nums}
+.news-label>span{overflow-wrap:anywhere;display:flex;justify-content:space-between;align-items:center;gap:4px;font-family:"Noto Serif JP","Yu Mincho",serif;font-size:clamp(15px,1.75vw,20px);font-weight:600}
 .news-label>span>span{color:#8a632c;font-size:23px}
 .news-controls{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 auto 6px}
 .news-controls button{font:inherit;color:#75603e;min-width:44px;min-height:44px;background:none;border:0;cursor:pointer;padding:0}
@@ -85,15 +87,9 @@
 .news-dots button::before{content:"";width:9px;height:9px;border-radius:50%;background:#bfb3a0}
 .news-dots button[aria-current="true"]::before{background:#86622b}
 .news-list{width:min(90%,840px);margin:8px auto 0}
-.news-list summary{width:max-content;max-width:100%;margin:auto;text-align:center;font-family:"Noto Serif JP","Yu Mincho",serif;font-weight:600;font-size:17px;cursor:pointer;padding:10px 14px;border-bottom:1px solid #92723e;list-style:none}
-.news-list summary::-webkit-details-marker{display:none}
-.news-list summary::after{content:"＋";color:#86622b;margin-left:12px}
-.news-list[open] summary::after{content:"−"}
-.news-list-content{margin-top:25px;border-top:1px solid #c9bda7}
-.news-list-content article{padding:20px 5px;border-bottom:1px solid #c9bda7;scroll-margin-top:95px}
-.news-list-content article h3{margin:5px 0 10px;font-family:"Noto Serif JP","Yu Mincho",serif;line-height:1.55;font-size:20px}
-.news-list-content p{margin:8px 0;line-height:1.9;font-size:15px}
-.news-list-content a,.news-reservation-note a{text-decoration:underline;text-underline-offset:3px}
+.news-list-link{display:flex;width:max-content;max-width:100%;min-height:44px;align-items:center;gap:12px;margin:auto;text-align:center;font-family:"Noto Serif JP","Yu Mincho",serif;font-weight:600;font-size:17px;padding:10px 14px;border-bottom:1px solid #92723e}
+.news-list-link span{color:#86622b;font-size:23px;line-height:1}
+.news-reservation-note a{text-decoration:underline;text-underline-offset:3px}
 .news-reservation-note{line-height:1.8;border-left:3px solid #ac8951;padding-left:12px;margin:22px 0}
 @media(max-width:760px){
   #news.kadoya-news{padding:42px 0 40px}

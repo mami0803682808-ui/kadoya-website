@@ -17,7 +17,7 @@ class Check(HTMLParser):
         if tag=='a' and a.get('href','').startswith('/'):
             href=a['href'].split('#')[0]
             if href.endswith('/'):assert (root/href.lstrip('/')/'index.html').exists(),href
-for file in [root/'index.html']+[root/p/'index.html' for p in ['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku','seo']]:
+for file in [root/'index.html']+[root/p/'index.html' for p in ['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku','seo']]+sorted((root/'news').rglob('index.html')):
     p=Check();p.file=file;s=file.read_text();p.feed(s)
     for schema in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>',s,re.S):json.loads(schema)
     if file.parent.name in ['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku']:

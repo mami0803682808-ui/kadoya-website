@@ -1,19 +1,31 @@
 /* Native swipe/snap, gentle fabric sway, and dated notice expiry (JST). */
 (() => {
-  const root = document.getElementById('news');
-  if (!root) return;
   document.querySelectorAll('[data-news-expires]').forEach(el => {
     if (Date.now() >= Date.parse(el.dataset.newsExpires)) el.hidden = true;
   });
+  document.querySelectorAll('[data-news-expired-label]').forEach(el => {
+    if (Date.now() >= Date.parse(el.dataset.newsExpiredLabel)) el.hidden = false;
+  });
+  const root = document.getElementById('news');
+  if (!root) return;
+  // The three former homepage detail anchors resolve to their permanent article URLs.
+  const legacy = {
+    '#news-reservation': '/news/2027-new-year-reservations/',
+    '#news-dessert': '/news/2027-shiratama-ice/',
+    '#news-price': '/news/2027-price-revision/'
+  };
+  if (Object.prototype.hasOwnProperty.call(legacy, location.hash)) {
+    location.replace(legacy[location.hash]);
+    return;
+  }
   const track = root.querySelector('.news-track');
-  const list = root.querySelector('.news-list');
   const controls = root.querySelector('.news-controls');
   const dots = controls.querySelector('.news-dots');
   const prev = controls.querySelector('.news-prev');
   const next = controls.querySelector('.news-next');
   const panels = [...track.querySelectorAll('.news-panel:not([hidden])')];
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (!panels.length) { root.hidden = true; return; }
+  if (!panels.length) { root.querySelector('.news-rail').hidden = true; controls.hidden = true; return; }
   function position(panel) {
     return Math.max(0, Math.min(track.scrollWidth - track.clientWidth, panel.offsetLeft - panels[0].offsetLeft));
   }
@@ -59,17 +71,5 @@
       e.preventDefault();move(current()+(e.key==='ArrowRight'?1:-1));
     }
   });
-  document.querySelectorAll('[data-news-target]').forEach(link=>{
-    link.addEventListener('click',()=>{
-      const target=document.getElementById(link.dataset.newsTarget);
-      if(target&&!target.hidden)list.open=true;
-    });
-  });
-  const revealHash=()=>{
-    const target=panels.map(p=>document.getElementById(p.querySelector('[data-news-target]').dataset.newsTarget)).find(el=>el&&'#'+el.id===location.hash);
-    if(target&&!target.hidden)list.open=true;
-  };
-  window.addEventListener('hashchange',revealHash);
-  revealHash();
   update();
 })();
