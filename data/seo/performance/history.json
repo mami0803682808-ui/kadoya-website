@@ -2010,5 +2010,124 @@
     "tbtMs": 0,
     "transferBytes": 794449,
     "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
+  },
+  {
+    "mode": "mobile",
+    "measuredAt": "2026-12-17T16:04:01.369Z",
+    "url": "http://localhost:8080/",
+    "sourceCommit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+    "status": "incomplete",
+    "measurementErrors": [
+      {
+        "audit": "largest-contentful-paint",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "total-blocking-time",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "interactive",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "redirects",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "uses-rel-preconnect",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "third-party-summary",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "third-party-facades",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "long-tasks",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "offscreen-images",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "render-blocking-resources",
+        "error": "The page did not display content that qualifies as a Largest Contentful Paint (LCP). Ensure the page has a valid LCP element and then try again. (NO_LCP)"
+      },
+      {
+        "audit": "unminified-css",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "unminified-javascript",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "unused-css-rules",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "unused-javascript",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "modern-image-formats",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "uses-optimized-images",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "uses-text-compression",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "uses-responsive-images",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "efficient-animated-content",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "duplicated-javascript",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "legacy-javascript",
+        "error": "NO_LCP"
+      },
+      {
+        "audit": "uses-http2",
+        "error": "NO_LCP"
+      }
+    ],
+    "performance": null,
+    "accessibility": 0.97,
+    "seo": 1,
+    "cls": 0,
+    "transferBytes": 736916,
+    "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
+  },
+  {
+    "mode": "desktop",
+    "measuredAt": "2026-12-17T16:04:15.743Z",
+    "url": "http://localhost:8080/",
+    "sourceCommit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+    "status": "measured",
+    "measurementErrors": [],
+    "performance": 0.99,
+    "accessibility": 0.97,
+    "seo": 1,
+    "lcpMs": 862.9512,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 794247,
+    "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
   }
 ]

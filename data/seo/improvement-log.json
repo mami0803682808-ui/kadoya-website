@@ -3,7 +3,7 @@
     "keyword": "角屋 小牧",
     "targetPath": "/",
     "status": "observing",
-    "nextReviewDate": "2027-01-14",
+    "nextReviewDate": "2027-01-15",
     "actions": [
       {
         "date": "2026-10-01",
@@ -758,6 +758,32 @@
           }
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 1.6837349397590362,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 1.6837349397590362,
+          "impressions": 332,
+          "clicks": 48,
+          "ctr": 0.14457831325301204,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.1011904761904763,
+            "impressions": 336,
+            "clicks": 87,
+            "ctr": 0.25892857142857145,
+            "status": "measured"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
@@ -1519,10 +1545,36 @@
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 7.529411764705882,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 7.529411764705882,
+          "impressions": 34,
+          "clicks": 2,
+          "ctr": 0.058823529411764705,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.2051282051282053,
+            "impressions": 39,
+            "clicks": 2,
+            "ctr": 0.05128205128205128,
+            "status": "measured"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-14"
+    "nextReviewDate": "2027-01-15"
   },
   {
     "keyword": "小牧 定食",
@@ -2307,10 +2359,36 @@
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 8.666666666666668,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 8.666666666666668,
+          "impressions": 12,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.90625,
+            "impressions": 32,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-14"
+    "nextReviewDate": "2027-01-15"
   },
   {
     "keyword": "小牧 モーニング",
@@ -3069,10 +3147,36 @@
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 10.320754716981131,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.320754716981131,
+          "impressions": 159,
+          "clicks": 1,
+          "ctr": 0.006289308176100629,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 10.75625,
+            "impressions": 160,
+            "clicks": 1,
+            "ctr": 0.00625,
+            "status": "measured"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-14"
+    "nextReviewDate": "2027-01-15"
   },
   {
     "keyword": "小牧 味噌煮込み",
@@ -3831,10 +3935,36 @@
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-14"
+    "nextReviewDate": "2027-01-15"
   },
   {
     "keyword": "小牧 味噌煮込みきしめん",
@@ -4593,10 +4723,36 @@
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-14"
+    "nextReviewDate": "2027-01-15"
   },
   {
     "keyword": "小牧 味噌カツ",
@@ -5355,10 +5511,36 @@
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 3.1363636363636362,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.1363636363636362,
+          "impressions": 22,
+          "clicks": 3,
+          "ctr": 0.13636363636363635,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.3703703703703702,
+            "impressions": 27,
+            "clicks": 3,
+            "ctr": 0.1111111111111111,
+            "status": "measured"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-14"
+    "nextReviewDate": "2027-01-15"
   },
   {
     "keyword": "小牧 田楽",
@@ -6117,9 +6299,35 @@
         },
         "done": "Add dedicated news pages and New Year reservation and hours notices",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T01:03:13+09:00",
+        "commit": "f1c3bf14061358f06af6bc1ac6b9b3a8181fb3ef",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Refresh noren stylesheet cache",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-14"
+    "nextReviewDate": "2027-01-15"
   }
 ]
