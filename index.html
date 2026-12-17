@@ -25,6 +25,8 @@ html.kadoya-home .opening:not(.opening-shortcuts-ready) .opening-shortcuts{displ
 <link rel="stylesheet" href="style-base.css?v=20261122-local-fonts">
 <script defer src="script-base.js?v=20261217-opening-shortcuts"></script>
 <link rel="stylesheet" href="style.css?v=20261129-hours-placement">
+<link rel="stylesheet" href="news.css?v=20261217">
+<script defer src="news.js?v=20261217"></script>
 <script defer src="script.js?v=20261116-stable-opening"></script>
 <script type="application/ld+json" id="kadoya-restaurant-schema">
 {
@@ -56,7 +58,7 @@ html.kadoya-home .opening:not(.opening-shortcuts-ready) .opening-shortcuts{displ
 <a class="logo desktop-vertical-logo" href="#top" aria-label="角屋 トップへ"><svg class="header-vertical-mark" viewBox="0 0 720 2160" role="img" aria-label="角屋"><defs><clipPath id="header-crest-clip"><circle cx="360" cy="305" r="305"/></clipPath><clipPath id="header-kaku-clip"><path d="M670 35H1245V715H620V620H670Z"/></clipPath><mask id="header-authentic-logo" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="2160" style="mask-type:alpha"><g clip-path="url(#header-crest-clip)"><svg x="55" y="0" width="610" height="610" viewBox="95 95 565 565"><image href="images/optimized/kadoya-logo-lossless.webp" width="2086" height="754"/></svg></g><svg x="35" y="680" width="650" height="710" viewBox="620 35 625 680"><image href="images/optimized/kadoya-logo-lossless.webp" width="2086" height="754" clip-path="url(#header-kaku-clip)"/></svg><svg x="0" y="1440" width="720" height="690" viewBox="1300 35 720 680"><image href="images/optimized/kadoya-logo-lossless.webp" width="2086" height="754"/></svg></mask></defs><rect width="720" height="2160" fill="currentColor" mask="url(#header-authentic-logo)"/></svg><img class="brand-logo mobile-brand-logo" src="images/optimized/kadoya-logo-lossless.webp" alt="角屋" width="2086" height="754" decoding="async"></a>
 <button class="menu-btn" aria-label="メニューを開く" aria-controls="main-nav" aria-expanded="false"><span>メニュー</span><b aria-hidden="true">☰</b></button>
 <nav id="main-nav" class="nav">
-<a href="#menu">お品書き</a><a href="#shop">店舗案内</a><a href="#access">アクセス</a><a href="#about">角屋について</a><a href="#media">メディア紹介</a><a href="#reservation">ご予約</a><a href="#recruit">スタッフ募集</a>
+<a href="#menu">お品書き</a><a href="#news">お知らせ</a><a href="#shop">店舗案内</a><a href="#access">アクセス</a><a href="#about">角屋について</a><a href="#media">メディア紹介</a><a href="#reservation">ご予約</a><a href="#recruit">スタッフ募集</a>
 </nav>
 </header>
 <main id="top">
@@ -85,6 +87,69 @@ html.kadoya-home .opening:not(.opening-shortcuts-ready) .opening-shortcuts{displ
       <h1><span class="hero-line">五十三年、</span><span class="hero-line">守り続けた味。</span></h1>
     </div>
   </div>
+</section>
+<section id="news" class="kadoya-news" aria-labelledby="news-heading">
+  <h2 id="news-heading">角屋からの<br>お知らせ</h2>
+  <div class="news-rail">
+    <div class="news-bamboo" aria-hidden="true"></div>
+    <div class="news-track" id="news-track" aria-label="お知らせを横にスライド" tabindex="0">
+      <article class="news-panel" data-news-expires="2027-01-04T00:00:00+09:00">
+        <a class="news-fabric" href="#news-reservation" data-news-target="news-reservation">
+          <span class="news-visual news-visual-reservation">
+            <span class="news-kicker">1月2日（土）・3日（日）</span>
+            <span class="news-visual-title">ご予約状況の<br>お知らせ</span>
+            <span class="news-visual-sub">ご予約なしでもご来店いただけます</span>
+          </span>
+          <span class="news-label"><time datetime="2026-12-17">2026.12.17</time><span>年始のご予約について <span aria-hidden="true">›</span></span></span>
+        </a>
+      </article>
+      <article class="news-panel">
+        <a class="news-fabric" href="#news-dessert" data-news-target="news-dessert">
+          <span class="news-visual news-visual-photo">
+            <img src="images/optimized/shiratama-ice-news.webp" alt="抹茶白玉アイスと黒ごま白玉アイス" width="720" height="787" loading="lazy" decoding="async">
+            <span class="news-photo-label">1月4日より</span>
+          </span>
+          <span class="news-label"><time datetime="2026-12-17">2026.12.17</time><span>新作白玉アイス <span aria-hidden="true">›</span></span></span>
+        </a>
+      </article>
+      <article class="news-panel">
+        <a class="news-fabric" href="#news-price" data-news-target="news-price">
+          <span class="news-visual news-visual-price">
+            <span class="news-kicker">1月4日より</span>
+            <span class="news-visual-title">一部商品<br>価格改定の<br>お知らせ</span>
+          </span>
+          <span class="news-label"><time datetime="2026-12-17">2026.12.17</time><span>価格改定について <span aria-hidden="true">›</span></span></span>
+        </a>
+      </article>
+    </div>
+  </div>
+  <div class="news-controls" hidden>
+    <button type="button" class="news-prev" aria-label="前のお知らせ" aria-controls="news-track">‹</button>
+    <div class="news-dots" role="group" aria-label="お知らせの選択"></div>
+    <button type="button" class="news-next" aria-label="次のお知らせ" aria-controls="news-track">›</button>
+  </div>
+  <details id="news-list" class="news-list">
+    <summary>お知らせ一覧</summary>
+    <div class="news-list-content">
+      <article id="news-reservation" tabindex="-1" data-news-expires="2027-01-04T00:00:00+09:00">
+        <time datetime="2026-12-17">2026.12.17</time>
+        <h3>1月2日・3日のご予約状況について</h3>
+        <p>ありがたいことに、両日とも事前予約枠が埋まりました。当日ご来店のお客様のお席もご用意しておりますので、ご予約なしでもお越しいただけます。</p>
+        <p>混雑が予想されるため、11時からの早めのご来店をおすすめいたします。皆様のご来店を心よりお待ちしております。</p>
+        <a href="#holiday-hours">年末年始の営業時間はこちら ›</a>
+      </article>
+      <article id="news-dessert" tabindex="-1">
+        <time datetime="2026-12-17">2026.12.17</time>
+        <h3>新作白玉アイス 1月4日より販売</h3>
+        <p>抹茶白玉アイス・黒ごま白玉アイス（各650円・税込）。2027年1月4日（月）より販売いたします。</p>
+      </article>
+      <article id="news-price" tabindex="-1">
+        <time datetime="2026-12-17">2026.12.17</time>
+        <h3>一部商品価格改定のお知らせ</h3>
+        <p>人件費・原材料費の高騰に伴い、2027年1月4日（月）より一部商品の価格を改定いたします。何卒ご理解賜りますようお願い申し上げます。</p>
+      </article>
+    </div>
+  </details>
 </section>
 <section class="section commitment commitment-editorial" id="commitment">
 <div class="craft-intro reveal">
@@ -194,7 +259,7 @@ html.kadoya-home .opening:not(.opening-shortcuts-ready) .opening-shortcuts{displ
 </section>
 <section id="reservation" class="section reservation-section">
 <div class="section-title"><p>RESERVATION</p><h2>お席のご予約</h2><span>ご予約は、お電話にて承ります。</span></div>
-<div class="reservation-layout"><div><p>店内のスペースに限りがあるため、曜日・時期によってご予約時間を設けております。</p><dl class="reservation-times"><div><dt>平日</dt><dd>営業時間内でご予約いただけます。<br>ご予約時刻の指定はありません。</dd></div><div><dt>土日祝</dt><dd>昼：11:00のみ<br>夜：17:00のみ</dd></div><div><dt>GW・お盆・年末年始</dt><dd>昼：11:00のみ<br>夜：17:00のみ</dd></div></dl><p class="reservation-note">※2026年12月30日〜2027年1月3日の夜営業はお休みします。<a href="#holiday-hours">年末年始の営業案内はこちら</a>。<br>ご予約時刻から10分以上遅れた場合は、他のお客様を優先し、キャンセル扱いとなる場合がございます。時間厳守にご協力をお願いいたします。定休日は毎週水曜日・第2火曜日です。営業日の変更や臨時休業は公式Instagramをご確認ください。</p></div><div class="phone-panel"><p class="icon-heading"><svg class="contact-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 10.8c1.6 3.1 3.5 5 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.7 3.8.7.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.3c.6 0 1 .4 1 1 0 1.3.2 2.6.7 3.8.1.4 0 .8-.2 1.1l-2.2 2.2z"/></svg><span>お席のご予約はこちら</span></p><a href="tel:0568722127" class="phone-number">0568-72-2127</a><span>タップして電話する</span><p class="phone-caption">※当店は愛知県小牧市の「角屋」です。犬山市にも同名の店舗がございますので、ご予約の際は所在地をご確認ください。</p></div></div>
+<div class="reservation-layout"><div><p>店内のスペースに限りがあるため、曜日・時期によってご予約時間を設けております。</p><dl class="reservation-times"><div><dt>平日</dt><dd>営業時間内でご予約いただけます。<br>ご予約時刻の指定はありません。</dd></div><div><dt>土日祝</dt><dd>昼：11:00のみ<br>夜：17:00のみ</dd></div><div><dt>GW・お盆・年末年始</dt><dd>昼：11:00のみ<br>夜：17:00のみ</dd></div></dl><p class="news-reservation-note" data-news-expires="2027-01-04T00:00:00+09:00"><strong>1月2日・3日：</strong>事前予約枠が埋まりました。当日のお席もご用意しております。<br><a href="#news-reservation" data-news-target="news-reservation">ご予約状況の詳細はこちら ›</a></p><p class="reservation-note">※2026年12月30日〜2027年1月3日の夜営業はお休みします。<a href="#holiday-hours">年末年始の営業案内はこちら</a>。<br>ご予約時刻から10分以上遅れた場合は、他のお客様を優先し、キャンセル扱いとなる場合がございます。時間厳守にご協力をお願いいたします。定休日は毎週水曜日・第2火曜日です。営業日の変更や臨時休業は公式Instagramをご確認ください。</p></div><div class="phone-panel"><p class="icon-heading"><svg class="contact-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 10.8c1.6 3.1 3.5 5 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.7 3.8.7.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.3c.6 0 1 .4 1 1 0 1.3.2 2.6.7 3.8.1.4 0 .8-.2 1.1l-2.2 2.2z"/></svg><span>お席のご予約はこちら</span></p><a href="tel:0568722127" class="phone-number">0568-72-2127</a><span>タップして電話する</span><p class="phone-caption">※当店は愛知県小牧市の「角屋」です。犬山市にも同名の店舗がございますので、ご予約の際は所在地をご確認ください。</p></div></div>
 </section>
 <section id="recruit" class="section recruit-section">
 <div class="section-title"><p>RECRUIT</p><h2>スタッフ募集</h2><span>アルバイト・パート</span></div>

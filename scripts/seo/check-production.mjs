@@ -5,7 +5,7 @@ import {execFileSync} from 'node:child_process';
 import puppeteer from 'puppeteer-core';
 const base=process.env.SITE_URL||'https://komaki-kadoya.com';
 const output=process.env.CHECK_OUTPUT||'/tmp/kadoya-production-check.json';
-const paths=['index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
+const paths=['index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/shiratama-ice-news.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const result={checkedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),base,files:[],layouts:[],status:'failed'};
 let browser;
@@ -33,6 +33,22 @@ try {
       const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,brokenImages:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src),phone:[...document.querySelectorAll('a[href^="tel:"]')].map(a=>a.getAttribute('href'))}));
       if(state.overflow||state.brokenImages.length||!state.phone.includes('tel:0568722127'))throw new Error(`Layout failed: ${width} ${route} ${JSON.stringify(state)}`);
       if(route==='/') {
+        // News curtains: narrow view must scroll; arrow and detail navigation remain operable.
+        const news = await page.evaluate(() => {
+          const t=document.querySelector('#news-track');
+          return {count:t.querySelectorAll('.news-panel:not([hidden])').length,scrollable:t.scrollWidth>t.clientWidth+2,overflow:document.querySelector('#news').getBoundingClientRect().width>innerWidth+1};
+        });
+        if(news.overflow||news.count<2)throw new Error('News layout failed: '+JSON.stringify(news));
+        if(width===375){
+          if(!news.scrollable)throw new Error('News carousel is not scrollable on mobile');
+          await page.click('.news-next');
+          await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft>60);
+          await page.click('.news-prev');
+          await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft<2);
+        }
+        await page.click('.news-panel:not([hidden]) .news-fabric');
+        await page.waitForFunction(()=>document.querySelector('#news-list').open);
+        await page.evaluate(()=>{document.querySelector('#news-list').open=false;window.scrollTo({top:0,behavior:'instant'});});
         const shortcut = '.opening-shortcuts a[href="#menu"]';
         await page.waitForSelector(shortcut,{hidden:true,timeout:5000});
         await page.evaluate(()=>{
