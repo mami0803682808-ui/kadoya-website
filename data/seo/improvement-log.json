@@ -839,6 +839,32 @@
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 1.6377245508982037,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 1.6377245508982037,
+          "impressions": 334,
+          "clicks": 52,
+          "ctr": 0.15568862275449102,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.0979228486646884,
+            "impressions": 337,
+            "clicks": 88,
+            "ctr": 0.26112759643916916,
+            "status": "measured"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
   },
@@ -1678,6 +1704,32 @@
           }
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 7.121212121212121,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 7.121212121212121,
+          "impressions": 33,
+          "clicks": 2,
+          "ctr": 0.06060606060606061,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.210526315789474,
+            "impressions": 38,
+            "clicks": 2,
+            "ctr": 0.05263157894736842,
+            "status": "measured"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -2547,6 +2599,32 @@
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 8.666666666666668,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 8.666666666666668,
+          "impressions": 12,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.90625,
+            "impressions": 32,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -3388,6 +3466,32 @@
           }
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 10.322981366459627,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.322981366459627,
+          "impressions": 161,
+          "clicks": 1,
+          "ctr": 0.006211180124223602,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 10.753086419753087,
+            "impressions": 162,
+            "clicks": 1,
+            "ctr": 0.006172839506172839,
+            "status": "measured"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -4231,6 +4335,32 @@
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -5072,6 +5202,32 @@
           }
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -5915,6 +6071,32 @@
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 3.1363636363636362,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.1363636363636362,
+          "impressions": 22,
+          "clicks": 3,
+          "ctr": 0.13636363636363635,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.3703703703703702,
+            "impressions": 27,
+            "clicks": 3,
+            "ctr": 0.1111111111111111,
+            "status": "measured"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -6756,6 +6938,32 @@
           }
         },
         "done": "Replace stylized noren rail with a natural black bamboo texture",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-18T13:27:41+09:00",
+        "commit": "c2a9f08899ac08b6bb148eb660ec04cb9757321d",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Extend desktop noren rail across the full content width",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
