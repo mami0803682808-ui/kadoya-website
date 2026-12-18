@@ -40,9 +40,11 @@ try {
         // Warm curtains stay on the homepage; details and archive use independent pages.
         const news = await page.evaluate(() => {
           const t=document.querySelector('#news-track');
-          return {count:t.querySelectorAll('.news-panel:not([hidden])').length,scrollable:t.scrollWidth>t.clientWidth+2,overflow:document.querySelector('#news').getBoundingClientRect().width>innerWidth+1,inlineDetails:!!document.querySelector('#news-list')};
+          const section=document.querySelector('#news').getBoundingClientRect();
+          const rail=document.querySelector('.news-rail').getBoundingClientRect();
+          return {railFullWidth:Math.abs(rail.left-section.left)<2&&Math.abs(rail.right-section.right)<2,count:t.querySelectorAll('.news-panel:not([hidden])').length,scrollable:t.scrollWidth>t.clientWidth+2,overflow:document.querySelector('#news').getBoundingClientRect().width>innerWidth+1,inlineDetails:!!document.querySelector('#news-list')};
         });
-        if(news.overflow||news.count>4||news.inlineDetails)throw new Error('News layout failed: '+JSON.stringify(news));
+        if(news.overflow||news.count>4||news.inlineDetails||(news.count>0&&!news.railFullWidth))throw new Error('News layout failed: '+JSON.stringify(news));
         if(width===375&&news.count>1){
           if(!news.scrollable)throw new Error('News carousel is not scrollable on mobile');
           await page.click('.news-next');
