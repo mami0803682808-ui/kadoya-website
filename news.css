@@ -19,10 +19,10 @@
 }
 .news-rail{position:relative;width:min(100%,1040px);margin:auto}
 .news-bamboo{
-  position:absolute;top:12px;left:0;right:0;height:12px;border-radius:6px;
-  background:repeating-linear-gradient(90deg,transparent 0 119px,#14130f 120px,#9d8352 121px,#3c3020 124px,transparent 126px 244px),
-    linear-gradient(180deg,#181713 5%,#61523c 32%,#29241c 45%,#11110e 82%,#382b1b);
-  box-shadow:0 2px 3px #291d1622;
+  position:absolute;top:10px;left:0;right:0;height:16px;border-radius:3px;
+  background:url('/images/optimized/kurotake-noren-rail.webp') center / 100% 100% no-repeat;
+  filter:drop-shadow(0 2px 2px #291d1626);
+  pointer-events:none;
 }
 .news-track{
   --news-gap:26px;
@@ -101,6 +101,7 @@
 .news-reservation-note a{text-decoration:underline;text-underline-offset:3px}
 .news-reservation-note{line-height:1.8;border-left:3px solid #ac8951;padding-left:12px;margin:22px 0}
 @media(max-width:760px){
+  .news-bamboo{background-size:760px 100%}
   #news.kadoya-news{padding:42px 0 40px}
   #news-heading{font-size:27px;margin-bottom:22px}
   .news-track{--news-gap:17px;padding-inline:20px;scroll-padding-inline:20px}
