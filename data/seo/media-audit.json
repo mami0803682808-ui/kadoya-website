@@ -1,7 +1,7 @@
 {
   "measurement": "Referenced local asset bytes; not LCP or transfer bytes. Hidden and lazy assets may not load on first view.",
-  "totalReferencedBytes": 68536975,
-  "imageBytes": 55432194,
+  "totalReferencedBytes": 68666985,
+  "imageBytes": 55562204,
   "videoBytes": 13104781,
   "over500KB": [
     {
@@ -97,6 +97,7 @@
     "images/kadoya-hands.jpg": 234548,
     "images/optimized/kadoya-logo-lossless.webp": 163584,
     "images/optimized/kadoya-hands-display.webp": 140378,
+    "images/optimized/2027-new-year-gozen.webp": 130010,
     "images/optimized/shiratama-ice-news.webp": 57142,
     "images/video-dengaku.jpg": 56771,
     "videos/kadoya-dengaku.mp4": 2138092,

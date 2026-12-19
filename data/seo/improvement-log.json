@@ -3,7 +3,7 @@
     "keyword": "角屋 小牧",
     "targetPath": "/",
     "status": "observing",
-    "nextReviewDate": "2027-01-15",
+    "nextReviewDate": "2027-01-16",
     "actions": [
       {
         "date": "2026-10-01",
@@ -890,6 +890,33 @@
           }
         },
         "done": "Add year-end soba dine-in-only announcement",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": 1.6265060240963856,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 1.6265060240963856,
+          "impressions": 332,
+          "clicks": 49,
+          "ctr": 0.14759036144578314,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.0985074626865672,
+            "impressions": 335,
+            "clicks": 85,
+            "ctr": 0.2537313432835821,
+            "status": "measured"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
@@ -1783,10 +1810,37 @@
         },
         "done": "Add year-end soba dine-in-only announcement",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": 7.121212121212121,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 7.121212121212121,
+          "impressions": 33,
+          "clicks": 2,
+          "ctr": 0.06060606060606061,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.210526315789474,
+            "impressions": 38,
+            "clicks": 2,
+            "ctr": 0.05263157894736842,
+            "status": "measured"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-15"
+    "nextReviewDate": "2027-01-16"
   },
   {
     "keyword": "小牧 定食",
@@ -2703,10 +2757,37 @@
         },
         "done": "Add year-end soba dine-in-only announcement",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": 8.75,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 8.75,
+          "impressions": 12,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.727272727272727,
+            "impressions": 33,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-15"
+    "nextReviewDate": "2027-01-16"
   },
   {
     "keyword": "小牧 モーニング",
@@ -3597,10 +3678,37 @@
         },
         "done": "Add year-end soba dine-in-only announcement",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": 10.32716049382716,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.32716049382716,
+          "impressions": 162,
+          "clicks": 1,
+          "ctr": 0.006172839506172839,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 10.754601226993865,
+            "impressions": 163,
+            "clicks": 1,
+            "ctr": 0.006134969325153374,
+            "status": "measured"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-15"
+    "nextReviewDate": "2027-01-16"
   },
   {
     "keyword": "小牧 味噌煮込み",
@@ -4491,10 +4599,37 @@
         },
         "done": "Add year-end soba dine-in-only announcement",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-15"
+    "nextReviewDate": "2027-01-16"
   },
   {
     "keyword": "小牧 味噌煮込みきしめん",
@@ -5385,10 +5520,37 @@
         },
         "done": "Add year-end soba dine-in-only announcement",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-15"
+    "nextReviewDate": "2027-01-16"
   },
   {
     "keyword": "小牧 味噌カツ",
@@ -6279,10 +6441,37 @@
         },
         "done": "Add year-end soba dine-in-only announcement",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": 3.142857142857143,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.142857142857143,
+          "impressions": 21,
+          "clicks": 3,
+          "ctr": 0.14285714285714285,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.3846153846153846,
+            "impressions": 26,
+            "clicks": 3,
+            "ctr": 0.11538461538461539,
+            "status": "measured"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-15"
+    "nextReviewDate": "2027-01-16"
   },
   {
     "keyword": "小牧 田楽",
@@ -7173,9 +7362,36 @@
         },
         "done": "Add year-end soba dine-in-only announcement",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-19T19:32:03+09:00",
+        "commit": "e03ad36ffe46280bd7bf6efeef5399e4d113a045",
+        "files": [
+          "images/optimized/2027-new-year-gozen.webp",
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add limited New Year gozen announcement for January 2",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-15"
+    "nextReviewDate": "2027-01-16"
   }
 ]
