@@ -8,7 +8,7 @@ const output=process.env.CHECK_OUTPUT||'/tmp/kadoya-production-check.json';
 const newsPosts=JSON.parse(fs.readFileSync('data/news.json','utf8'));
 const newsPages=['news/index.html',...newsPosts.map(p=>'news/'+p.slug+'/index.html')];
 const newsRoutes=newsPages.map(file=>'/'+file.replace(/index\.html$/,''));
-const paths=['news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/2027-new-year-gozen.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
+const paths=['news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/2027-new-year-gozen-photo.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const result={checkedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),base,files:[],layouts:[],status:'failed'};
 let browser;
