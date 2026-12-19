@@ -8,7 +8,7 @@ const output=process.env.CHECK_OUTPUT||'/tmp/kadoya-production-check.json';
 const newsPosts=JSON.parse(fs.readFileSync('data/news.json','utf8'));
 const newsPages=['news/index.html',...newsPosts.map(p=>'news/'+p.slug+'/index.html')];
 const newsRoutes=newsPages.map(file=>'/'+file.replace(/index\.html$/,''));
-const paths=['news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
+const paths=['news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/2027-new-year-gozen.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const result={checkedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),base,files:[],layouts:[],status:'failed'};
 let browser;
@@ -44,7 +44,7 @@ try {
           const rail=document.querySelector('.news-rail').getBoundingClientRect();
           return {railFullWidth:Math.abs(rail.left-section.left)<2&&Math.abs(rail.right-section.right)<2,count:t.querySelectorAll('.news-panel:not([hidden])').length,scrollable:t.scrollWidth>t.clientWidth+2,overflow:document.querySelector('#news').getBoundingClientRect().width>innerWidth+1,inlineDetails:!!document.querySelector('#news-list')};
         });
-        if(news.overflow||news.count>5||news.inlineDetails||(news.count>0&&!news.railFullWidth))throw new Error('News layout failed: '+JSON.stringify(news));
+        if(news.overflow||news.count>6||news.inlineDetails||(news.count>0&&!news.railFullWidth))throw new Error('News layout failed: '+JSON.stringify(news));
         if(width===375&&news.count>1){
           if(!news.scrollable)throw new Error('News carousel is not scrollable on mobile');
           await page.click('.news-next');

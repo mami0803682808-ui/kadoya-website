@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://komaki-kadoya.com"
-HOME_LIMIT = 5
+HOME_LIMIT = 6
 LOGO = "/images/optimized/kadoya-logo-lossless.webp"
 CSS_VERSION = "20261217-archive"
 # Embed the small shared stylesheet into generated pages so new-page styling
@@ -70,7 +70,7 @@ def card(post, hidden=False):
       </article>'''
 
 def homepage_section():
-    # Render only the newest five. Timed posts disappear on the client's next page load.
+    # Render only the newest six. Timed posts disappear on the client's next page load.
     cards = "\n".join(card(p) for p in POSTS[:HOME_LIMIT])
     return f'''<section id="news" class="kadoya-news" aria-labelledby="news-heading">
   <h2 id="news-heading">角屋からの<br>お知らせ</h2>
