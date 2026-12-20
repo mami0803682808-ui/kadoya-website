@@ -1,9 +1,9 @@
 [
   {
     "mode": "mobile",
-    "measuredAt": "2026-12-20T03:55:06.257Z",
+    "measuredAt": "2026-12-20T10:30:01.197Z",
     "url": "http://localhost:8080/",
-    "sourceCommit": "4b3a3f3c854f8f5050aab385f9ea93475f95377e",
+    "sourceCommit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
     "status": "incomplete",
     "measurementErrors": [
       {
@@ -99,23 +99,23 @@
     "accessibility": 0.97,
     "seo": 1,
     "cls": 0,
-    "transferBytes": 873022,
+    "transferBytes": 873002,
     "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
   },
   {
     "mode": "desktop",
-    "measuredAt": "2026-12-20T03:55:20.335Z",
+    "measuredAt": "2026-12-20T10:30:14.055Z",
     "url": "http://localhost:8080/",
-    "sourceCommit": "4b3a3f3c854f8f5050aab385f9ea93475f95377e",
+    "sourceCommit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
     "status": "measured",
     "measurementErrors": [],
-    "performance": 1,
+    "performance": 0.99,
     "accessibility": 0.97,
     "seo": 1,
-    "lcpMs": 801.8301999999999,
+    "lcpMs": 861.5788,
     "cls": 0,
     "tbtMs": 0,
-    "transferBytes": 873022,
+    "transferBytes": 873002,
     "limitations": "Local lab measurement of current source, not real-user or production CDN performance."
   }
 ]

@@ -997,6 +997,32 @@
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 1.6204819277108433,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 1.6204819277108433,
+          "impressions": 332,
+          "clicks": 50,
+          "ctr": 0.15060240963855423,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.1014925373134328,
+            "impressions": 335,
+            "clicks": 85,
+            "ctr": 0.2537313432835821,
+            "status": "measured"
+          }
+        },
+        "done": "Update homepage search title and description",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
   },
@@ -1995,6 +2021,32 @@
           }
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 6.96875,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 6.96875,
+          "impressions": 32,
+          "clicks": 2,
+          "ctr": 0.0625,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.4705882352941178,
+            "impressions": 34,
+            "clicks": 2,
+            "ctr": 0.058823529411764705,
+            "status": "measured"
+          }
+        },
+        "done": "Update homepage search title and description",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -3023,6 +3075,32 @@
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 8.75,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 8.75,
+          "impressions": 12,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.823529411764707,
+            "impressions": 34,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Update homepage search title and description",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -4023,6 +4101,32 @@
           }
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 10.442424242424243,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.442424242424243,
+          "impressions": 165,
+          "clicks": 1,
+          "ctr": 0.006060606060606061,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 10.86144578313253,
+            "impressions": 166,
+            "clicks": 1,
+            "ctr": 0.006024096385542169,
+            "status": "measured"
+          }
+        },
+        "done": "Update homepage search title and description",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -5025,6 +5129,32 @@
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Update homepage search title and description",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -6025,6 +6155,32 @@
           }
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Update homepage search title and description",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -7027,6 +7183,32 @@
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 3.142857142857143,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.142857142857143,
+          "impressions": 21,
+          "clicks": 3,
+          "ctr": 0.14285714285714285,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.3846153846153846,
+            "impressions": 26,
+            "clicks": 3,
+            "ctr": 0.11538461538461539,
+            "status": "measured"
+          }
+        },
+        "done": "Update homepage search title and description",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -8027,6 +8209,32 @@
           }
         },
         "done": "Show a coming-soon teaser for the New Year gozen",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-20T19:29:14+09:00",
+        "commit": "8227bc46eee3408d2c8936c7aabd9f5b2a926df7",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Update homepage search title and description",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
