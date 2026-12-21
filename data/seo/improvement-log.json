@@ -1049,6 +1049,32 @@
         },
         "done": "Publish New Year gozen meal announcement with food photo",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "index.html"
+        ],
+        "rankAtAction": 1.653250773993808,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 1.653250773993808,
+          "impressions": 323,
+          "clicks": 51,
+          "ctr": 0.15789473684210525,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.107361963190184,
+            "impressions": 326,
+            "clicks": 87,
+            "ctr": 0.2668711656441718,
+            "status": "measured"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
   },
@@ -2099,6 +2125,33 @@
           }
         },
         "done": "Publish New Year gozen meal announcement with food photo",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "index.html",
+          "kishimen/index.html"
+        ],
+        "rankAtAction": 6.514285714285714,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 6.514285714285714,
+          "impressions": 35,
+          "clicks": 4,
+          "ctr": 0.11428571428571428,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.5277777777777777,
+            "impressions": 36,
+            "clicks": 4,
+            "ctr": 0.1111111111111111,
+            "status": "measured"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -3179,6 +3232,33 @@
         },
         "done": "Publish New Year gozen meal announcement with food photo",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "index.html",
+          "teishoku/index.html"
+        ],
+        "rankAtAction": 8.75,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 8.75,
+          "impressions": 12,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.6,
+            "impressions": 35,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -4231,6 +4311,33 @@
           }
         },
         "done": "Publish New Year gozen meal announcement with food photo",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "index.html",
+          "morning/index.html"
+        ],
+        "rankAtAction": 10.514124293785311,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.514124293785311,
+          "impressions": 177,
+          "clicks": 1,
+          "ctr": 0.005649717514124294,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 10.904494382022472,
+            "impressions": 178,
+            "clicks": 1,
+            "ctr": 0.0056179775280898875,
+            "status": "measured"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -5285,6 +5392,33 @@
         },
         "done": "Publish New Year gozen meal announcement with food photo",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "index.html",
+          "misonikomi/index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -6337,6 +6471,33 @@
           }
         },
         "done": "Publish New Year gozen meal announcement with food photo",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "index.html",
+          "misonikomi/index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -7391,6 +7552,33 @@
         },
         "done": "Publish New Year gozen meal announcement with food photo",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "index.html",
+          "misokatsu/index.html"
+        ],
+        "rankAtAction": 3.1,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.1,
+          "impressions": 20,
+          "clicks": 3,
+          "ctr": 0.15,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.36,
+            "impressions": 25,
+            "clicks": 3,
+            "ctr": 0.12,
+            "status": "measured"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -8443,6 +8631,33 @@
           }
         },
         "done": "Publish New Year gozen meal announcement with food photo",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-21T21:39:32+09:00",
+        "commit": "7d5d8f7f7b99218b5a26699ae4f8b456ebde35e3",
+        "files": [
+          "dengaku/index.html",
+          "index.html"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Correct December 30 and 31 morning last order to 10:30",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
