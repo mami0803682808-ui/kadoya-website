@@ -8,7 +8,8 @@ const output=process.env.CHECK_OUTPUT||'/tmp/kadoya-production-check.json';
 const newsPosts=JSON.parse(fs.readFileSync('data/news.json','utf8'));
 const newsPages=['news/index.html',...newsPosts.map(p=>'news/'+p.slug+'/index.html')];
 const newsRoutes=newsPages.map(file=>'/'+file.replace(/index\.html$/,''));
-const paths=['news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/2027-new-year-gozen-photo.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
+const menuSheets=['Teishoku','Miso','Kishimen','Donburi','Miniset','Ippin'].map(name=>'images/grand-menu-20270104/'+name+'.webp');
+const paths=[...menuSheets,'news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/2027-new-year-gozen-photo.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const result={checkedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),base,files:[],layouts:[],status:'failed'};
 let browser;
@@ -37,6 +38,10 @@ try {
       if(newsRoutes.includes(route)&&!(await page.$eval('.news-page-header img',img=>img.getBoundingClientRect().width<=141)))throw new Error('News page styling failed: '+route);
       if(state.overflow||state.brokenImages.length||!state.phone.includes('tel:0568722127'))throw new Error(`Layout failed: ${width} ${route} ${JSON.stringify(state)}`);
       if(route==='/') {
+        await page.click('.grand-menu-sheets summary');
+        const menuState=await page.evaluate(()=>({links:document.querySelectorAll('.grand-menu-sheets a').length,open:document.querySelector('.grand-menu-sheets').open,notice:document.querySelector('.grand-menu-notice').textContent,overflow:document.documentElement.scrollWidth>innerWidth+1}));
+        if(menuState.links!==6||!menuState.open||menuState.overflow||!menuState.notice.includes('2027年1月4日'))throw new Error('Grand menu notice/sheets failed: '+JSON.stringify(menuState));
+        await page.click('.grand-menu-sheets summary');
         // Warm curtains stay on the homepage; details and archive use independent pages.
         const news = await page.evaluate(() => {
           const t=document.querySelector('#news-track');

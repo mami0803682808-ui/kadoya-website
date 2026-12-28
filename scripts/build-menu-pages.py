@@ -47,6 +47,7 @@ for slug,title,headline,intro,names,note in pages:
           +seo_overrides.get(slug,intro))
     page_title='角屋の定食メニュー・税込価格｜小牧のランチ' if slug=='teishoku' else title+'｜角屋・田県神社前駅から徒歩1分'
     social_title=page_title if slug=='teishoku' else title+'｜角屋'
+    effective_notice='' if slug=='morning' else '<p class="note"><strong>2027年1月4日からのメニュー・税込価格です。</strong><br>2026年12月30日〜2027年1月3日はメニューが異なります。ご来店時に店内メニューをご確認ください（1月1日は休業）。</p>'
     intro_html=f'<h2>{headline}</h2><p>{intro}</p>' if headline or intro else ''
     if slug=='teishoku':
         intro_html+='<a class="button" href="/#menu">全メニュー・価格を見る</a>'
@@ -61,7 +62,7 @@ for slug,title,headline,intro,names,note in pages:
 <body><header><a href="/" aria-label="角屋 トップへ"><img src="/images/optimized/kadoya-logo-lossless.webp" alt="角屋" width="2086" height="754"></a><a class="phone" href="tel:0568722127">電話で予約</a></header>
 <main><nav class="breadcrumb" aria-label="パンくず"><a href="/">角屋</a><span>／</span><span>{title}</span></nav>
 <section class="intro"><p class="eyebrow">KADOYA · KOMAKI</p><h1>{title}</h1>{intro_html}</section>
-<section aria-label="料理と料金"><p class="note">表示価格はすべて税込です。最新の価格は店頭・モバイルオーダーでご確認ください。</p><div class="dishes">{''.join(cards)}</div><p class="note">{note}</p><a class="button" href="/#menu">お品書きをすべて見る</a></section>
+<section aria-label="料理と料金">{effective_notice}<p class="note">表示価格はすべて税込です。最新の価格は店頭・モバイルオーダーでご確認ください。</p><div class="dishes">{''.join(cards)}</div><p class="note">{note}</p><a class="button" href="/#menu">お品書きをすべて見る</a></section>
 <section class="visit"><p class="eyebrow">VISIT KADOYA</p><h2>田県神社前駅から徒歩1分</h2>{shop}<p><a class="button" href="/#access">アクセス・地図を見る</a></p><p><a href="https://www.instagram.com/komaki_kadoya/" target="_blank" rel="noopener">最新の営業案内は公式Instagramへ</a></p></section>
 <section class="related"><h2>ほかのお品書き</h2><nav aria-label="料理別ページ">{links}</nav></section></main><footer><a href="/">角屋 公式サイト</a><p>1973年3月3日創業 · 愛知県小牧市久保一色1038-1</p></footer></body></html>'''
     target=ROOT/slug;target.mkdir(exist_ok=True);(target/'index.html').write_text(output)
