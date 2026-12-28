@@ -1134,6 +1134,34 @@
         },
         "done": "Improve grand menu notice contrast on the light background",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": 2.014705882352941,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 2.014705882352941,
+          "impressions": 340,
+          "clicks": 53,
+          "ctr": 0.15588235294117647,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.4447674418604652,
+            "impressions": 344,
+            "clicks": 87,
+            "ctr": 0.25290697674418605,
+            "status": "measured"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
   },
@@ -2271,6 +2299,34 @@
           }
         },
         "done": "Improve grand menu notice contrast on the light background",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": 6.269230769230769,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 6.269230769230769,
+          "impressions": 26,
+          "clicks": 4,
+          "ctr": 0.15384615384615385,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.689655172413793,
+            "impressions": 29,
+            "clicks": 4,
+            "ctr": 0.13793103448275862,
+            "status": "measured"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -3438,6 +3494,34 @@
         },
         "done": "Improve grand menu notice contrast on the light background",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": 8.3,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 8.3,
+          "impressions": 10,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.485714285714286,
+            "impressions": 35,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -4576,6 +4660,34 @@
           }
         },
         "done": "Improve grand menu notice contrast on the light background",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": 10.751173708920188,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.751173708920188,
+          "impressions": 213,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 11.074766355140186,
+            "impressions": 214,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -5717,6 +5829,34 @@
         },
         "done": "Improve grand menu notice contrast on the light background",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -6856,6 +6996,34 @@
           }
         },
         "done": "Improve grand menu notice contrast on the light background",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -7997,6 +8165,34 @@
         },
         "done": "Improve grand menu notice contrast on the light background",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": 3.2142857142857144,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.2142857142857144,
+          "impressions": 14,
+          "clicks": 3,
+          "ctr": 0.21428571428571427,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.4210526315789473,
+            "impressions": 19,
+            "clicks": 3,
+            "ctr": 0.15789473684210525,
+            "status": "measured"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -9136,6 +9332,34 @@
           }
         },
         "done": "Improve grand menu notice contrast on the light background",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-28T18:19:40+09:00",
+        "commit": "776296378dd63503b8b29846a938307eb2259901",
+        "files": [
+          "images/dessert-menu.webp",
+          "index.html",
+          "style.css"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Publish dessert menu and clarify January 4 launch applies only to shiratama ice",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],

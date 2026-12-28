@@ -1,7 +1,7 @@
 {
   "measurement": "Referenced local asset bytes; not LCP or transfer bytes. Hidden and lazy assets may not load on first view.",
-  "totalReferencedBytes": 70437773,
-  "imageBytes": 57332992,
+  "totalReferencedBytes": 70650509,
+  "imageBytes": 57545728,
   "videoBytes": 13104781,
   "over500KB": [
     {
@@ -181,6 +181,7 @@
     "images/side-tori-karaage.jpg": 520714,
     "images/optimized/side-tori-karaage-640.webp": 39578,
     "images/optimized/side-tori-karaage-1200.webp": 97122,
+    "images/dessert-menu.webp": 212736,
     "images/cola-frozen-cocktail.jpg": 161390,
     "images/orange-frozen-cocktail.jpg": 119434,
     "images/annin-vanilla-cocktail.jpg": 104015,
