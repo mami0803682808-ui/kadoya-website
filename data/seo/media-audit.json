@@ -1,7 +1,7 @@
 {
   "measurement": "Referenced local asset bytes; not LCP or transfer bytes. Hidden and lazy assets may not load on first view.",
-  "totalReferencedBytes": 68687873,
-  "imageBytes": 55583092,
+  "totalReferencedBytes": 70437773,
+  "imageBytes": 57332992,
   "videoBytes": 13104781,
   "over500KB": [
     {
@@ -104,6 +104,12 @@
     "images/IMG_3132.jpg": 369233,
     "images/optimized/IMG_3132-640.webp": 57016,
     "images/optimized/IMG_3132-1200.webp": 154586,
+    "images/grand-menu-20270104/Teishoku.webp": 301202,
+    "images/grand-menu-20270104/Miso.webp": 313730,
+    "images/grand-menu-20270104/Kishimen.webp": 308240,
+    "images/grand-menu-20270104/Donburi.webp": 251726,
+    "images/grand-menu-20270104/Miniset.webp": 248092,
+    "images/grand-menu-20270104/Ippin.webp": 326910,
     "images/autumn-matsutake-gozen.jpg": 2508187,
     "images/optimized/autumn-matsutake-gozen-640.webp": 44604,
     "images/optimized/autumn-matsutake-gozen-1200.webp": 109196,
