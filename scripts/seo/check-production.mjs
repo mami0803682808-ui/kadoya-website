@@ -9,7 +9,9 @@ const newsPosts=JSON.parse(fs.readFileSync('data/news.json','utf8'));
 const newsPages=['news/index.html',...newsPosts.map(p=>'news/'+p.slug+'/index.html')];
 const newsRoutes=newsPages.map(file=>'/'+file.replace(/index\.html$/,''));
 const menuSheets=['Teishoku','Miso','Kishimen','Donburi','Miniset','Ippin'].map(name=>'images/grand-menu-20270104/'+name+'.webp');
-const paths=[...menuSheets,'news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/2027-new-year-gozen-photo.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
+const paths=['images/dessert-menu.webp',...menuSheets,'news-pages.css',...newsPages,'index.html','style-base.css','style.css','script-base.js','script.js','media-loading.js','news.css','news.js','images/optimized/asa-noren-weave.webp','images/optimized/kurotake-noren-rail.webp','images/optimized/shiratama-ice-news.webp','images/optimized/2027-new-year-gozen-photo.webp','images/optimized/kadoya-logo-lossless.webp',...['kishimen','morning','misonikomi','teishoku','misokatsu','dengaku'].map(p=>p+'/index.html')];
+const homepage=fs.readFileSync('index.html','utf8');
+if(!homepage.includes('<h3>リッチ抹茶フラッペ</h3><p class="dish-price">680円</p>')||!homepage.includes('白玉アイス2種のみ、2027年1月4日から')||!homepage.includes('images/dessert-menu.webp'))throw new Error('Dessert price or launch notice missing');
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const result={checkedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),base,files:[],layouts:[],status:'failed'};
 let browser;
@@ -81,6 +83,14 @@ try {
         for(const key of ['set','noodle','side','morning','season']) {
           await page.click(`[data-menu-tab="${key}"]`);
           await page.waitForFunction(key=>document.querySelector(`[data-menu-tab="${key}"]`).getAttribute('aria-selected')==='true'&&!document.querySelector(`[data-menu-panel="${key}"]`).hidden,{},key);
+          if(key==='side') {
+            await page.evaluate(()=>{const group=[...document.querySelectorAll('details.menu-group')].find(el=>el.querySelector('summary')?.textContent.includes('お飲み物・デザート'));if(!group.open)group.querySelector('summary').click();});
+            await page.click('.dessert-menu-sheet summary');
+            await page.waitForFunction(()=>document.querySelector('.dessert-menu-sheet img').naturalWidth>0);
+            const dessert=await page.$eval('.dessert-menu-sheet',el=>({open:el.open,overflow:document.documentElement.scrollWidth>innerWidth+1,text:el.textContent}));
+            if(!dessert.open||dessert.overflow||!dessert.text.includes('白玉アイス2種のみ1月4日'))throw new Error('Dessert menu display failed');
+          }
+
         }
         await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
         await page.waitForSelector(shortcut,{hidden:true,timeout:5000});
