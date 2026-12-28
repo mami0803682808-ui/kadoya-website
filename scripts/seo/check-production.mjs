@@ -55,9 +55,9 @@ try {
         if(width===375&&news.count>1){
           if(!news.scrollable)throw new Error('News carousel is not scrollable on mobile');
           await page.click('.news-next');
-          await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft>60);
+          console.log('Waiting at source check',new Error().stack.split('\n')[1]); await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft>60);
           await page.click('.news-prev');
-          await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft<2);
+          console.log('Waiting at source check',new Error().stack.split('\n')[1]); await page.waitForFunction(()=>document.querySelector('#news-track').scrollLeft<2);
         }
         if(news.count){
           const articleHref=await page.$eval('.news-panel:not([hidden]) .news-fabric',a=>a.href);
@@ -79,14 +79,15 @@ try {
         });
         await page.waitForSelector(shortcut,{visible:true,timeout:5000});
         await page.click(shortcut);
-        await page.waitForFunction(()=>Math.abs(document.querySelector('#menu').getBoundingClientRect().top)<250);
+        console.log('Waiting at source check',new Error().stack.split('\n')[1]); await page.waitForFunction(()=>Math.abs(document.querySelector('#menu').getBoundingClientRect().top)<250);
         for(const key of ['set','noodle','side','morning','season']) {
           await page.click(`[data-menu-tab="${key}"]`);
-          await page.waitForFunction(key=>document.querySelector(`[data-menu-tab="${key}"]`).getAttribute('aria-selected')==='true'&&!document.querySelector(`[data-menu-panel="${key}"]`).hidden,{},key);
+          console.log('Waiting at source check',new Error().stack.split('\n')[1]); await page.waitForFunction(key=>document.querySelector(`[data-menu-tab="${key}"]`).getAttribute('aria-selected')==='true'&&!document.querySelector(`[data-menu-panel="${key}"]`).hidden,{},key);
           if(key==='side') {
             await page.evaluate(()=>{const group=[...document.querySelectorAll('details.menu-group')].find(el=>el.querySelector('summary')?.textContent.includes('お飲み物・デザート'));if(!group.open)group.querySelector('summary').click();});
             await page.click('.dessert-menu-sheet summary');
-            await page.waitForFunction(()=>document.querySelector('.dessert-menu-sheet img').naturalWidth>0);
+            await page.$eval('.dessert-menu-sheet img',el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+            console.log('Waiting at source check',new Error().stack.split('\n')[1]); await page.waitForFunction(()=>document.querySelector('.dessert-menu-sheet img').naturalWidth>0);
             const dessert=await page.$eval('.dessert-menu-sheet',el=>({open:el.open,overflow:document.documentElement.scrollWidth>innerWidth+1,text:el.textContent}));
             if(!dessert.open||dessert.overflow||!dessert.text.includes('白玉アイス2種のみ1月4日'))throw new Error('Dessert menu display failed');
           }
