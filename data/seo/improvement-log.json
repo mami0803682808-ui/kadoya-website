@@ -1219,6 +1219,33 @@
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": 2.0327380952380953,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 2.0327380952380953,
+          "impressions": 336,
+          "clicks": 54,
+          "ctr": 0.16071428571428573,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.45,
+            "impressions": 340,
+            "clicks": 90,
+            "ctr": 0.2647058823529412,
+            "status": "measured"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
   },
@@ -2441,6 +2468,33 @@
           }
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": 6.375,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 6.375,
+          "impressions": 24,
+          "clicks": 4,
+          "ctr": 0.16666666666666666,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.740740740740741,
+            "impressions": 27,
+            "clicks": 4,
+            "ctr": 0.14814814814814814,
+            "status": "measured"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -3693,6 +3747,33 @@
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": 8.3,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 8.3,
+          "impressions": 10,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 9.485714285714286,
+            "impressions": 35,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -4916,6 +4997,33 @@
           }
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": 10.79111111111111,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.79111111111111,
+          "impressions": 225,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 11.097345132743364,
+            "impressions": 226,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -6142,6 +6250,33 @@
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -7366,6 +7501,33 @@
           }
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
@@ -8592,6 +8754,33 @@
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": 3.25,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.25,
+          "impressions": 16,
+          "clicks": 2,
+          "ctr": 0.125,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.4285714285714284,
+            "impressions": 21,
+            "clicks": 3,
+            "ctr": 0.14285714285714285,
+            "status": "measured"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
@@ -9816,6 +10005,33 @@
           }
         },
         "done": "Add year-end and New Year menu page for 2026–2027",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-29T14:24:40+09:00",
+        "commit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+        "files": [
+          "images/newyear-menu-2027/miso.webp",
+          "images/newyear-menu-2027/misonikomi-donburi.webp"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
