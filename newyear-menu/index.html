@@ -37,8 +37,7 @@ h1{font-size:clamp(1.6rem,3.8vw,2.65rem);margin:0 0 12px}
 .menu-page h2{font-size:1.35rem;margin:0 0 12px}
 .menu-page a{display:block}
 .menu-page img{display:block;width:100%;height:auto;border-radius:2px;background:var(--paper)}
-.gozen-details{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:center}
-.gozen-details .date{margin-bottom:4px}.gozen-price{color:var(--gold);font-weight:700;font-size:1.6rem;margin:8px 0 0}.gozen-price small{font-size:.85rem;font-weight:400}.gozen-details .gozen-link{display:inline-block;margin:12px 0 0;min-height:44px}
+.gozen-extra{padding:8px 0 0}
 .zoom-note{font-size:.8rem;margin:9px 0 0;text-align:right;color:var(--muted)}
 .extra{padding:26px 0}
 .extra a{display:inline-block;margin:6px 0;min-height:44px}
@@ -47,7 +46,7 @@ footer{padding-block:20px 36px;text-align:center;border-top:1px solid #50483e;co
   .intro{grid-template-columns:minmax(0,1fr) 94px;gap:12px;padding:22px 0 18px}
   h1{font-size:1.55rem;margin-bottom:8px}.date{font-size:.92rem}
   .note{font-size:.84rem}.menu-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.menu-nav .featured-nav{grid-column:span 1}
-  .menu-page{padding:20px 0 26px}.gozen-details{grid-template-columns:1fr;gap:12px}
+  .menu-page{padding:20px 0 26px}
 }
 @media(max-width:350px){.intro{grid-template-columns:minmax(0,1fr)}.cover{max-width:110px;justify-self:start}}
 </style>
@@ -87,14 +86,9 @@ footer{padding-block:20px 36px;text-align:center;border-top:1px solid #50483e;co
   <section id="gozen" class="menu-page">
     <h2>開運年明け御膳</h2>
     <p class="date">1/2〜 数量限定・なくなり次第終了</p>
-    <div class="gozen-details">
-      <a href="/images/optimized/2027-new-year-gozen-photo.webp" aria-label="開運年明け御膳の写真を拡大"><img src="/images/optimized/2027-new-year-gozen-photo.webp" width="960" height="784" alt="大エビフライ、刺身、紅白きしめんなどの開運年明け御膳" decoding="async"></a>
-      <div>
-        <p class="gozen-price">2,980円 <small>（税込）</small></p>
-        <p class="note">大エビフライ、刺身2種、紅白きしめんなど、縁起のよい食材を盛り込んだお正月限定の御膳です。</p>
-        <p class="note">※仕入れ状況により、内容が異なる場合がございます。</p>
-        <a class="gozen-link" href="/news/2027-new-year-gozen/">開運年明け御膳の詳細を見る</a>
-      </div>
+    <a href="/images/optimized/2027-new-year-gozen.webp" aria-label="開運年明け御膳のお品書きを拡大"><img src="/images/optimized/2027-new-year-gozen.webp" width="840" height="1188" alt="開運年明け御膳 税込2,980円。大エビフライ、刺身2種、紅白きしめんなど。数量限定。" loading="lazy" decoding="async"></a>
+    <div class="extra gozen-extra">
+      <a href="/news/2027-new-year-gozen/">開運年明け御膳の詳細を見る</a>
     </div>
   </section>
   <section id="kishimen" class="menu-page">
