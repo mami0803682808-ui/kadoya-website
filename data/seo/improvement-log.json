@@ -3,7 +3,7 @@
     "keyword": "角屋 小牧",
     "targetPath": "/",
     "status": "observing",
-    "nextReviewDate": "2027-01-26",
+    "nextReviewDate": "2027-01-27",
     "actions": [
       {
         "date": "2026-10-01",
@@ -1245,6 +1245,32 @@
           }
         },
         "done": "Fix New Year misonikomi image delivery path",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": 2.0458452722063036,
+        "baseline": {
+          "keyword": "角屋 小牧",
+          "targetPath": "/",
+          "rank": 2.0458452722063036,
+          "impressions": 349,
+          "clicks": 53,
+          "ctr": 0.1518624641833811,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 1.4305949008498584,
+            "impressions": 353,
+            "clicks": 93,
+            "ctr": 0.26345609065155806,
+            "status": "measured"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ]
@@ -2496,10 +2522,36 @@
         },
         "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": 6.375,
+        "baseline": {
+          "keyword": "小牧 きしめん",
+          "targetPath": "/kishimen/",
+          "rank": 6.375,
+          "impressions": 24,
+          "clicks": 4,
+          "ctr": 0.16666666666666666,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.740740740740741,
+            "impressions": 27,
+            "clicks": 4,
+            "ctr": 0.14814814814814814,
+            "status": "measured"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-26"
+    "nextReviewDate": "2027-01-27"
   },
   {
     "keyword": "小牧 定食",
@@ -3774,10 +3826,36 @@
         },
         "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": 13.923076923076923,
+        "baseline": {
+          "keyword": "小牧 定食",
+          "targetPath": "/teishoku/",
+          "rank": 13.923076923076923,
+          "impressions": 13,
+          "clicks": 0,
+          "ctr": 0,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 11.375,
+            "impressions": 40,
+            "clicks": 0,
+            "ctr": 0,
+            "status": "measured"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-26"
+    "nextReviewDate": "2027-01-27"
   },
   {
     "keyword": "小牧 モーニング",
@@ -5025,10 +5103,36 @@
         },
         "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": 10.84189723320158,
+        "baseline": {
+          "keyword": "小牧 モーニング",
+          "targetPath": "/morning/",
+          "rank": 10.84189723320158,
+          "impressions": 253,
+          "clicks": 1,
+          "ctr": 0.003952569169960474,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 11.114173228346457,
+            "impressions": 254,
+            "clicks": 1,
+            "ctr": 0.003937007874015748,
+            "status": "measured"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-26"
+    "nextReviewDate": "2027-01-27"
   },
   {
     "keyword": "小牧 味噌煮込み",
@@ -6277,10 +6381,36 @@
         },
         "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込み",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-26"
+    "nextReviewDate": "2027-01-27"
   },
   {
     "keyword": "小牧 味噌煮込みきしめん",
@@ -7529,10 +7659,36 @@
         },
         "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 味噌煮込みきしめん",
+          "targetPath": "/misonikomi/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-26"
+    "nextReviewDate": "2027-01-27"
   },
   {
     "keyword": "小牧 味噌カツ",
@@ -8781,10 +8937,36 @@
         },
         "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": 3.411764705882353,
+        "baseline": {
+          "keyword": "小牧 味噌カツ",
+          "targetPath": "/misokatsu/",
+          "rank": 3.411764705882353,
+          "impressions": 17,
+          "clicks": 1,
+          "ctr": 0.058823529411764705,
+          "status": "measured",
+          "siteMetrics": {
+            "rank": 3.409090909090909,
+            "impressions": 22,
+            "clicks": 3,
+            "ctr": 0.13636363636363635,
+            "status": "measured"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-26"
+    "nextReviewDate": "2027-01-27"
   },
   {
     "keyword": "小牧 田楽",
@@ -10033,9 +10215,35 @@
         },
         "done": "Fix New Year misonikomi image delivery path",
         "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
+      },
+      {
+        "date": "2026-12-30T16:05:08+09:00",
+        "commit": "f26a5fc48b05fd9236e8f889440edea141531928",
+        "files": [
+          "images/newyear-menu-2027/toshikoshi-soba.webp"
+        ],
+        "rankAtAction": null,
+        "baseline": {
+          "keyword": "小牧 田楽",
+          "targetPath": "/dengaku/",
+          "rank": null,
+          "impressions": 0,
+          "clicks": 0,
+          "ctr": null,
+          "status": "no_data",
+          "siteMetrics": {
+            "rank": null,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": null,
+            "status": "no_data"
+          }
+        },
+        "done": "Add December 31 limited soba menu and image",
+        "needs": "検索意図別の料理案内・表示性能の改善。効果は確定GSCデータで観察する。"
       }
     ],
     "status": "observing",
-    "nextReviewDate": "2027-01-26"
+    "nextReviewDate": "2027-01-27"
   }
 ]

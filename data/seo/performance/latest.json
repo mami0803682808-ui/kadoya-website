@@ -1,9 +1,9 @@
 [
   {
     "mode": "mobile",
-    "measuredAt": "2026-12-29T05:25:44.518Z",
+    "measuredAt": "2026-12-30T07:06:07.049Z",
     "url": "http://localhost:8080/",
-    "sourceCommit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+    "sourceCommit": "f26a5fc48b05fd9236e8f889440edea141531928",
     "status": "incomplete",
     "measurementErrors": [
       {
@@ -104,15 +104,15 @@
   },
   {
     "mode": "desktop",
-    "measuredAt": "2026-12-29T05:25:59.531Z",
+    "measuredAt": "2026-12-30T07:06:19.860Z",
     "url": "http://localhost:8080/",
-    "sourceCommit": "77893241ea0ee45c0c893867ea9ae51ed3b0736d",
+    "sourceCommit": "f26a5fc48b05fd9236e8f889440edea141531928",
     "status": "measured",
     "measurementErrors": [],
     "performance": 0.99,
     "accessibility": 0.97,
     "seo": 1,
-    "lcpMs": 882.2275,
+    "lcpMs": 882.8369,
     "cls": 0,
     "tbtMs": 0,
     "transferBytes": 1030071,
